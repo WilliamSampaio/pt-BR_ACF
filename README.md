@@ -13,6 +13,8 @@ aplicativos, sites e estudos.
 
 📚 Procurando a outra tradução? Veja a **[Bíblia King James Fiel 1611 (BKJ 1611)](https://github.com/WilliamSampaio/pt-BR_BKJ1611)**, no mesmo formato.
 
+🌍 Este repositório faz parte do **[Holy Dataset](https://github.com/WilliamSampaio/holy-dataset/blob/master/README.pt-BR.md)**, que reúne todas as traduções. Contribuições são bem-vindas!
+
 ## 🚀 Comece aqui
 
 1. **[Baixe o arquivo pt-BR_ACF.zip](https://github.com/WilliamSampaio/pt-BR_ACF/raw/master/pt-BR_ACF.zip)**, com a Bíblia inteira.
